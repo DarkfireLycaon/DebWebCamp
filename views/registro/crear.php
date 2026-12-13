@@ -51,7 +51,7 @@
 </div>
 
 </main>
-<script src="https://www.paypal.com/sdk/js?client-id=Adc6YGqAvfmtD_7WCDB9mf3AidMfM18ZQr49mGkIHEOF8XuFTW7aAMFuB09wVfMsKy54lOoFfpWqL3HS&enable-funding=venmo&currency=USD" data-sdk-integration-source="button-factory"></script>
+<script src="https://www.paypal.com/sdk/js?client-id=<?php echo $_ENV['PAYPAL_CLIENT_ID'] ?? ''; ?>&enable-funding=venmo&currency=USD" data-sdk-integration-source="button-factory"></script>
 
 
 <script>
